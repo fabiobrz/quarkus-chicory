@@ -20,6 +20,7 @@
         <module>hello-world-imports</module>
         <module>go-cel</module>
         <module>go-qrcode</module>
+        <module>llama2c-inference</module>
     </modules>
 
     <build>
