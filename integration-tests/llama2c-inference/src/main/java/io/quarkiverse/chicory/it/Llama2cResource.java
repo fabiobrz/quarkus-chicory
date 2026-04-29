@@ -134,11 +134,6 @@ public class Llama2cResource {
             // Convert URL to Path - handles both file:// and jar:// URLs
             if (resourceUrl.getProtocol().equals("file")) {
                 resourcesPath = Paths.get(resourceUrl.toURI()).getParent();
-                System.out.println("DEBUG: Resource URL: " + resourceUrl);
-                System.out.println("DEBUG: Resources path: " + resourcesPath);
-                System.out.println("DEBUG: Resources path absolute: " + resourcesPath.toAbsolutePath());
-                System.out.println("DEBUG: Files in directory: " + java.nio.file.Files.list(resourcesPath)
-                        .map(p -> p.getFileName().toString()).collect(java.util.stream.Collectors.joining(", ")));
             } else {
                 // For jar:// URLs, we need to extract to temp directory
                 throw new IllegalStateException("Model must be accessible as a file, not from JAR");
@@ -204,5 +199,3 @@ public class Llama2cResource {
         return output;
     }
 }
-
-

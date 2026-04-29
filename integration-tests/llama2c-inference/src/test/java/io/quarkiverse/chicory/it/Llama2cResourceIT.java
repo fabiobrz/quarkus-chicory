@@ -13,5 +13,3 @@ public class Llama2cResourceIT extends Llama2cResourceTest {
     // Inherits all tests from Llama2cResourceTest
     // Will run in native mode when -Dnative is specified
 }
-
-

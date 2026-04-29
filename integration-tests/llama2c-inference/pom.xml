@@ -32,6 +32,13 @@
             <artifactId>wasi</artifactId>
         </dependency>
         
+        <!-- Quarkus LangChain4j - AI Orchestration -->
+        <dependency>
+            <groupId>io.quarkiverse.langchain4j</groupId>
+            <artifactId>quarkus-langchain4j-core</artifactId>
+            <version>1.9.1</version>
+        </dependency>
+        
         <!-- Test Dependencies -->
         <dependency>
             <groupId>io.quarkus</groupId>
@@ -123,5 +130,3 @@
         </profile>
     </profiles>
 </project>
-
- -->
